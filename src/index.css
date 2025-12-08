@@ -11,3 +11,89 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+/* Main calculator wrapper */
+.calculator-container {
+  max-width: 360px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 14px;
+  background: #1e1e1e;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+}
+
+/* Display screen */
+.calculator-display {
+  width: 100%;
+  background: #000;
+  color: #0f0;
+  text-align: right;
+  padding: 22px 14px;
+  font-size: 2.4rem;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  border: 2px solid #333;
+}
+
+/* Spacing between button rows */
+.calculator-row {
+  margin-bottom: 12px;
+}
+
+/* Base button style */
+.calculator-button {
+  background: #3a3a3a;
+  color: white;
+  border-radius: 10px;
+  padding: 18px 0;
+  text-align: center;
+  font-size: 1.3rem;
+  margin-left: 5px;
+  cursor: pointer;
+  /* user-select: nne;o */
+  border: 1px solid #555;
+  transition: background 0.15s, transform 0.15s;
+}
+
+/* Hover and press effects */
+.calculator-button:hover {
+  background: #525252;
+}
+
+.calculator-button:active {
+  background: #606060;
+  transform: scale(0.97);
+}
+
+/* Operator buttons (+, -, /, *) */
+.calculator-operator {
+  background: #fe9505;
+  color: #fff;
+}
+
+.calculator-operator:hover {
+  background: #ffac37;
+}
+
+.calculator-operator:active {
+  background: #ffa82a;
+}
+
+/* Equals button */
+.calculator-equals {
+  background: #0a84ff;
+  color: #fff;
+}
+
+.calculator-equals:hover {
+  background: #3197ff;
+}
+
+.calculator-equals:active {
+  background: #1c8aff;
+}
+
+/* Wide zero button (col span 6) */
+.calculator-zero {
+  text-align: left;
+  padding-left: 26px;
+}
